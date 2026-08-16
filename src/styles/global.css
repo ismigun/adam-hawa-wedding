@@ -1,0 +1,30 @@
+@import "@fontsource/cormorant-garamond/400.css";
+@import "@fontsource/cormorant-garamond/500.css";
+
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/500.css";
+
+@import "tailwindcss";
+
+
+:root {
+  font-family: "Manrope", sans-serif;
+}
+
+
+.font-display {
+  font-family: "Cormorant Garamond", serif;
+}
+
+
+/* ========================================
+   OPENING INITIAL STATE
+   ======================================== */
+
+.opening-label,
+.opening-photo,
+.opening-names,
+.opening-date,
+.opening-cta {
+  opacity: 0;
+}
